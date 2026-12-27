@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 Official Portal & Downloads
+    url: https://tools.yhgindian.com
+    about: Check the latest releases and guides
+  - name: 📧 General Contact / Inquiries
+    url: mailto:yhgindian@gmail.com
+    about: For collaboration or non-bug inquiries
